@@ -5,7 +5,7 @@ Copy this template to `cc-lab-YOUR_ID/lab8/README.md` in your own repository. Fo
 - **Student name: SOK KIMHENG**
 - **Student ID: e20221601**
 - **Date completed: **
-- **Public estimate link:** <paste the link from the Share dialog here>
+- **Public estimate link:** <https://calculator.aws/#/estimate?id=ee3c3982c0182f33c4e6de135845df8be688dbfb>
 - **CSV export:** [estimate.csv](estimate.csv)
 
 ---
